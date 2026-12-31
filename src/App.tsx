@@ -18,6 +18,7 @@ import { ClockTimePicker } from "@/registry/default/clock-time-picker/clock-time
 
 const REPOSITORY_URL =
   "https://github.com/llvasconcellos2/shadcn-clock-time-picker"
+const AUTHOR_URL = "https://leonardo-vasconcellos.vercel.app/"
 const INSTALL_COMMAND =
   "npx shadcn@latest add https://llvasconcellos2.github.io/shadcn-clock-time-picker/r/clock-time-picker.json"
 
@@ -263,6 +264,16 @@ export function App() {
           <FormExample />
         </Example>
       </div>
+
+      <footer className="text-sm text-muted-foreground">
+        Made by{" "}
+        <a
+          href={AUTHOR_URL}
+          className="font-medium text-foreground underline underline-offset-4"
+        >
+          Leonardo Vasconcellos
+        </a>
+      </footer>
     </main>
   )
 }
