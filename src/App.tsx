@@ -20,7 +20,7 @@ const REPOSITORY_URL =
   "https://github.com/llvasconcellos2/shadcn-clock-time-picker"
 const AUTHOR_URL = "https://leonardo-vasconcellos.vercel.app/"
 const INSTALL_COMMAND =
-  "npx shadcn@latest add https://llvasconcellos2.github.io/shadcn-clock-time-picker/r/clock-time-picker.json"
+  "npx shadcn@latest add llvasconcellos2/shadcn-clock-time-picker/clock-time-picker"
 
 const openingHoursSchema = z
   .object({

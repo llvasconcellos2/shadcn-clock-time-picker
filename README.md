@@ -22,7 +22,7 @@ Requires React 19 and Tailwind CSS 4.
 ### CLI
 
 ```bash
-npx shadcn@latest add https://llvasconcellos2.github.io/shadcn-clock-time-picker/r/clock-time-picker.json
+npx shadcn@latest add llvasconcellos2/shadcn-clock-time-picker/clock-time-picker
 ```
 
 ### Manual
