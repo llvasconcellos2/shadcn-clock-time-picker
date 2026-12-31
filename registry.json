@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "shadcn-clock-time-picker",
+  "homepage": "https://llvasconcellos2.github.io/shadcn-clock-time-picker/",
+  "items": [
+    {
+      "name": "clock-time-picker",
+      "type": "registry:ui",
+      "title": "Clock Time Picker",
+      "description": "An analog clock time picker with an editable input, 24-hour and 12-hour formats, drag selection and keyboard support.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["popover", "button", "input"],
+      "files": [
+        {
+          "path": "registry/default/clock-time-picker/clock-time-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
